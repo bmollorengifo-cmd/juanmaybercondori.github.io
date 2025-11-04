@@ -1,0 +1,157 @@
+/* --- ESTILOS BÁSICOS Y TIPOGRAFÍA --- */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Fondo muy claro */
+    color: #333;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    color: #8B0000; /* Un color rojo oscuro, como una bobina de hilo */
+}
+
+/* --- CABECERA Y NAVEGACIÓN --- */
+header {
+    background-color: #fff;
+    color: #8B0000;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #FFD700; /* Un toque de "oro" o amarillo vibrante */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav {
+    background-color: #A9A9A9; /* Gris oscuro para contraste */
+    text-align: center;
+    padding: 10px 0;
+    position: sticky; /* Fija la navegación al hacer scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #8B0000;
+    border-radius: 5px;
+}
+
+/* --- ESTILOS DE MÓDULOS (CONTENIDO PRINCIPAL) --- */
+.modulo {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.modulo h3 {
+    border-bottom: 2px solid #FFD700;
+    padding-bottom: 10px;
+    font-size: 1.8em;
+    color: #333;
+}
+
+.contenido-modulo {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start; /* Alinea el texto e imagen arriba */
+    padding-top: 15px;
+}
+
+/* Para alternar la posición del texto/imagen en módulos impares/pares */
+.modulo:nth-child(odd) .contenido-modulo {
+    flex-direction: row-reverse; 
+}
+
+.texto {
+    flex: 2; /* Ocupa más espacio para el texto */
+}
+
+.imagen-placeholder {
+    flex: 1; /* Espacio para la imagen */
+    min-width: 250px;
+    text-align: center;
+    background-color: #eee;
+    padding: 15px;
+    border: 1px dashed #A9A9A9;
+    border-radius: 5px;
+}
+
+.imagen-placeholder p.caption {
+    font-size: 0.8em;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* --- SECCIÓN ACERCA DE --- */
+#acerca-de {
+    background-color: #e6e6fa; /* Un color suave para destacar esta sección */
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* RESPONSIVE DESIGN BÁSICO para celulares */
+@media (max-width: 768px) {
+    .contenido-modulo {
+        flex-direction: column; /* Apila el texto y la imagen en pantallas pequeñas */
+        align-items: stretch;
+    }
+    
+    .modulo:nth-child(odd) .contenido-modulo {
+        flex-direction: column; /* Asegura que no se invierta en móvil */
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+    
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+}
+.imagenes {
+    width: 350px;
+    height: 200px;
+}
